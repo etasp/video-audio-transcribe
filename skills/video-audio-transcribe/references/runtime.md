@@ -28,7 +28,7 @@ Do not run either command without user approval.
 
 ## Browser playback for transcription
 
-When `yt-dlp` is unavailable or reports that it needs a session, open the share URL in the normal browser and confirm it resolves to the requested video. If the site provides a close button on a login or HD upsell prompt, use it and check whether the guest player actually plays. A loaded title or video element alone does not establish playback access. Hand off if the browser requires sign-in, CAPTCHA, or personal verification, and stop on rate limits or explicit access denial.
+For Douyin transcription, open the share URL in the normal browser first and confirm it resolves to the requested video. Use this workflow for other sites when `yt-dlp` is unavailable or reports only a session requirement. If the site provides a close button on a login or HD upsell prompt, use it and check whether the guest player actually plays. A loaded title or video element alone does not establish playback access. Hand off if the browser requires sign-in, CAPTCHA, or personal verification, and stop on rate limits or explicit access denial.
 
 If the site offers a download control, use it. When the user wants a transcript and the site permits recording, guest playback can supply the speech as heard in the normal player. Seek to the beginning, record the playing audio at normal speed with the browser's media-capture capability, and stop at the end of the requested video or if playback becomes restricted. Use a single recording of the target player. Keep it in the task's working directory. Do not fetch hidden media URLs, export browser credentials, or work around capture restrictions.
 

@@ -9,10 +9,10 @@ Use this skill as a media-processing building block. Keep downloading, audio ext
 
 ## Select the shortest workflow
 
-1. For an online URL, use `scripts/download_video.py` with an existing `yt-dlp` when available. For a transcription request, follow [the browser playback workflow](references/runtime.md#browser-playback-for-transcription) if the downloader is unavailable or reports only a session requirement.
-2. For a local video when the user requests MP3, run `scripts/extract_audio.py`.
-3. For transcription, pass either the local video or audio file directly to `scripts/transcribe.py`.
-4. Preserve the raw timestamped result as the evidence copy. Apply requested uncertainty markers to the delivered TXT and SRT at the same timestamps.
+1. For speech transcription from a Douyin share or video URL, start with [ordinary browser playback](references/runtime.md#browser-playback-for-transcription) when browser access is available.
+2. For an explicit media download, or another online URL, use `scripts/download_video.py` with an existing `yt-dlp`. For transcription, use browser playback if the downloader is unavailable or reports only a session requirement.
+3. For a local video when the user requests MP3, run `scripts/extract_audio.py`.
+4. For transcription, pass the local video or audio file directly to `scripts/transcribe.py`. Preserve the raw timestamped result as the evidence copy and apply requested uncertainty markers to the delivered TXT and SRT at the same timestamps.
 
 Do not extract MP3 merely to feed Whisper; faster-whisper can read common video containers directly.
 
